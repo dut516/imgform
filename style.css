@@ -1,0 +1,10 @@
+:root { --bg: #ffffff; --fg: #1d2129; --muted: #5d6573; --accent: #3d5afe; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #17191d; --fg: #e7e9ec; --muted: #9aa2ad; --accent: #8c9eff; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 16px 60px; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; }
+.lead { font-size: 18px; }
+h1 { line-height: 1.2; }
+code { font-size: 14px; }
