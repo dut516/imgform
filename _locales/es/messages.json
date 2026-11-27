@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Imgform – Guardar imagen como PNG, JPG o WebP"
+  },
+  "extShortName": {
+    "message": "Imgform"
+  },
+  "extDescription": {
+    "message": "Haz clic derecho en una imagen y guárdala como PNG, JPG o WebP. Se convierte en tu equipo. Sin rastreo ni cuenta."
+  },
+  "menuParent": {
+    "message": "Guardar imagen como PNG / JPG / WebP"
+  },
+  "menu_png": {
+    "message": "PNG"
+  },
+  "menu_jpg": {
+    "message": "JPG"
+  },
+  "menu_webp": {
+    "message": "WebP"
+  },
+  "tagline": {
+    "message": "Clic derecho → Guardar imagen como PNG / JPG / WebP"
+  },
+  "permTitle": {
+    "message": "Permitir leer imágenes de todos los sitios"
+  },
+  "permBody": {
+    "message": "Muchas imágenes están en otros dominios (CDN). Esto permite leer la imagen en la que haces clic derecho. Se convierte en tu navegador y nunca se sube."
+  },
+  "permBtn": {
+    "message": "Permitir"
+  },
+  "permOk": {
+    "message": "Ya puedes guardar imágenes de todos los sitios."
+  },
+  "pendingSaved": {
+    "message": "Guardado: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optSaveAs": {
+    "message": "Preguntar dónde guardar cada archivo"
+  },
+  "proOptions": {
+    "message": "Opciones Pro"
+  },
+  "proLocked": {
+    "message": "Solo Pro"
+  },
+  "optQuality": {
+    "message": "Calidad de JPG y WebP:"
+  },
+  "optResize": {
+    "message": "Tamaño"
+  },
+  "resizeNone": {
+    "message": "Tamaño original"
+  },
+  "resizePercent": {
+    "message": "Escala (%)"
+  },
+  "resizeMax": {
+    "message": "Ancho máximo (px)"
+  },
+  "optTemplate": {
+    "message": "Nombre de archivo"
+  },
+  "templateHelp": {
+    "message": "Usa {name} {site} {date} {time} {n}"
+  },
+  "batchTitle": {
+    "message": "Guardar todas las imágenes de esta página como"
+  },
+  "batchMin": {
+    "message": "Omitir imágenes menores de (px)"
+  },
+  "batchNone": {
+    "message": "No se encontraron imágenes en esta página."
+  },
+  "batchBlocked": {
+    "message": "No se puede leer esta página (las páginas del navegador y la tienda están protegidas)."
+  },
+  "batchWorking": {
+    "message": "Guardando $P1$ imágenes…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "batchDone": {
+    "message": "Guardadas $P1$ · fallidas $P2$ (en Descargas/Imgform)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "proPitch": {
+    "message": "Pro añade calidad, tamaño, nombres de archivo y guardar todo, con un pago único de $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "proRequired": {
+    "message": "Es una opción Pro. Introduce una clave de licencia abajo."
+  },
+  "buyBtn": {
+    "message": "Obtener Pro"
+  },
+  "keyLabel": {
+    "message": "Clave de licencia"
+  },
+  "activateBtn": {
+    "message": "Activar"
+  },
+  "proActive": {
+    "message": "Pro está activo."
+  },
+  "deactivateBtn": {
+    "message": "Quitar la clave de este navegador"
+  },
+  "licInvalid": {
+    "message": "No se encontró la clave. Revisa si hay errores."
+  },
+  "licNetwork": {
+    "message": "No se pudo conectar con el servidor de licencias. Inténtalo de nuevo."
+  },
+  "licLimit": {
+    "message": "Esta clave ya está activa en demasiados navegadores. Quítala de uno primero."
+  },
+  "licRevoked": {
+    "message": "Esta clave ya no es válida."
+  },
+  "licWrong": {
+    "message": "Esta clave es de otro producto."
+  },
+  "licServer": {
+    "message": "Algo salió mal. Inténtalo más tarde."
+  },
+  "errPermission": {
+    "message": "Esa imagen está en otro sitio. Permite leer imágenes de todos los sitios arriba y vuelve a intentarlo."
+  },
+  "errFetch": {
+    "message": "No se pudo leer la última imagen. Puede que el sitio bloquee las descargas."
+  },
+  "errDecode": {
+    "message": "El tipo de la última imagen aún no se puede convertir (por ejemplo, SVG)."
+  },
+  "errEncode": {
+    "message": "Tu navegador no puede escribir este formato."
+  },
+  "footerPrivacy": {
+    "message": "No se sube nada"
+  },
+  "footerSource": {
+    "message": "Código fuente"
+  }
+}

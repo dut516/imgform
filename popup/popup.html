@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imgform</title>
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="../icons/icon48.png" alt="" width="28" height="28">
+  <div>
+    <strong>Imgform</strong> <span id="badge" class="badge hidden">Pro</span>
+    <div class="muted small" data-i18n="tagline"></div>
+  </div>
+</header>
+
+<section id="permBox" class="card">
+  <strong data-i18n="permTitle"></strong>
+  <p class="muted small" data-i18n="permBody"></p>
+  <button id="permBtn" class="btn primary" data-i18n="permBtn"></button>
+</section>
+<p id="permOk" class="ok small hidden" data-i18n="permOk"></p>
+
+<p id="err" class="warn small hidden"></p>
+
+<section class="card">
+  <label class="row"><input type="checkbox" id="saveAs"> <span data-i18n="optSaveAs"></span></label>
+</section>
+
+<details class="card pro-area" id="proArea">
+  <summary class="row between"><strong data-i18n="proOptions"></strong><span id="lockNote" class="lock small" data-i18n="proLocked"></span></summary>
+  <label class="field"><span data-i18n="optQuality"></span> <output id="qOut"></output>
+    <input type="range" id="quality" min="10" max="100" step="1"></label>
+  <label class="field"><span data-i18n="optResize"></span>
+    <span class="row">
+      <select id="resizeMode">
+        <option value="none" data-i18n="resizeNone"></option>
+        <option value="percent" data-i18n="resizePercent"></option>
+        <option value="max" data-i18n="resizeMax"></option>
+      </select>
+      <input type="number" id="resizeValue" min="1" max="10000">
+    </span></label>
+  <label class="field"><span data-i18n="optTemplate"></span>
+    <input type="text" id="template" spellcheck="false">
+    <span class="muted small" data-i18n="templateHelp"></span></label>
+  <div class="field">
+    <span data-i18n="batchTitle"></span>
+    <span class="row"><span class="muted small" data-i18n="batchMin"></span><input type="number" id="batchMin" min="0" max="5000"></span>
+    <span class="row" id="batchBtns">
+      <button class="btn" data-batch="png">PNG</button>
+      <button class="btn" data-batch="jpg">JPG</button>
+      <button class="btn" data-batch="webp">WebP</button>
+    </span>
+    <span id="batchMsg" class="small"></span>
+  </div>
+</details>
+
+<section id="buyBox" class="card">
+  <p class="small" id="pitch"></p>
+  <a id="buy" class="btn primary" target="_blank" rel="noopener" data-i18n="buyBtn"></a>
+  <label class="field"><span data-i18n="keyLabel"></span>
+    <span class="row"><input type="text" id="key" spellcheck="false" autocomplete="off"><button id="activate" class="btn" data-i18n="activateBtn"></button></span></label>
+  <span id="keyMsg" class="small"></span>
+</section>
+<section id="proBox" class="card hidden">
+  <p class="ok small"><span data-i18n="proActive"></span> <span id="keyShort" class="muted"></span></p>
+  <button id="deactivate" class="btn ghost small" data-i18n="deactivateBtn"></button>
+</section>
+
+<footer class="muted small">
+  <span data-i18n="footerPrivacy"></span> · <a id="source" target="_blank" rel="noopener" data-i18n="footerSource"></a>
+</footer>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

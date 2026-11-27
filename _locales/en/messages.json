@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Imgform – Save Image as PNG, JPG or WebP"
+  },
+  "extShortName": {
+    "message": "Imgform"
+  },
+  "extDescription": {
+    "message": "Right-click any image and save it as PNG, JPG or WebP. Converted on your device. No tracking, no account."
+  },
+  "menuParent": {
+    "message": "Save image as PNG / JPG / WebP"
+  },
+  "menu_png": {
+    "message": "PNG"
+  },
+  "menu_jpg": {
+    "message": "JPG"
+  },
+  "menu_webp": {
+    "message": "WebP"
+  },
+  "tagline": {
+    "message": "Right-click an image → Save image as PNG / JPG / WebP"
+  },
+  "permTitle": {
+    "message": "Allow reading images from all sites"
+  },
+  "permBody": {
+    "message": "Many images live on other domains (CDNs). This lets Imgform read the image you right-click. It is converted inside your browser and never uploaded."
+  },
+  "permBtn": {
+    "message": "Allow"
+  },
+  "permOk": {
+    "message": "Images from all sites can be saved."
+  },
+  "pendingSaved": {
+    "message": "Saved: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optSaveAs": {
+    "message": "Ask where to save each file"
+  },
+  "proOptions": {
+    "message": "Pro options"
+  },
+  "proLocked": {
+    "message": "Pro"
+  },
+  "optQuality": {
+    "message": "Quality for JPG and WebP:"
+  },
+  "optResize": {
+    "message": "Size"
+  },
+  "resizeNone": {
+    "message": "Original size"
+  },
+  "resizePercent": {
+    "message": "Scale (%)"
+  },
+  "resizeMax": {
+    "message": "Max width (px)"
+  },
+  "optTemplate": {
+    "message": "File name"
+  },
+  "templateHelp": {
+    "message": "Use {name} {site} {date} {time} {n}"
+  },
+  "batchTitle": {
+    "message": "Save all images on this page as"
+  },
+  "batchMin": {
+    "message": "Skip images smaller than (px)"
+  },
+  "batchNone": {
+    "message": "No images found on this page."
+  },
+  "batchBlocked": {
+    "message": "This page can’t be read (browser pages and the web store are protected)."
+  },
+  "batchWorking": {
+    "message": "Saving $P1$ images…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "batchDone": {
+    "message": "Saved $P1$ · failed $P2$ (in Downloads/Imgform)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "proPitch": {
+    "message": "Pro adds quality, resize, file names and save-all, for a one-time $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "proRequired": {
+    "message": "This is a Pro option. Enter a license key below."
+  },
+  "buyBtn": {
+    "message": "Get Pro"
+  },
+  "keyLabel": {
+    "message": "License key"
+  },
+  "activateBtn": {
+    "message": "Activate"
+  },
+  "proActive": {
+    "message": "Pro is active."
+  },
+  "deactivateBtn": {
+    "message": "Remove key from this browser"
+  },
+  "licInvalid": {
+    "message": "That key wasn’t found. Check for typos."
+  },
+  "licNetwork": {
+    "message": "Couldn’t reach the license server. Try again."
+  },
+  "licLimit": {
+    "message": "This key is already active on too many browsers. Remove it from one first."
+  },
+  "licRevoked": {
+    "message": "This key is no longer valid."
+  },
+  "licWrong": {
+    "message": "This key is for a different product."
+  },
+  "licServer": {
+    "message": "Something went wrong. Try again later."
+  },
+  "errPermission": {
+    "message": "That image is on another site. Allow reading images from all sites above, then try again."
+  },
+  "errFetch": {
+    "message": "Couldn’t read the last image. The site may block downloads."
+  },
+  "errDecode": {
+    "message": "The last image type can’t be converted yet (for example SVG)."
+  },
+  "errEncode": {
+    "message": "Your browser can’t write this format."
+  },
+  "footerPrivacy": {
+    "message": "Nothing is uploaded"
+  },
+  "footerSource": {
+    "message": "Source code"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Imgform – 이미지를 PNG·JPG·WebP로 저장"
+  },
+  "extShortName": {
+    "message": "Imgform"
+  },
+  "extDescription": {
+    "message": "이미지를 우클릭해 PNG·JPG·WebP로 저장하세요. 변환은 내 기기 안에서만. 추적·회원가입 없음."
+  },
+  "menuParent": {
+    "message": "PNG·JPG·WebP로 이미지 저장"
+  },
+  "menu_png": {
+    "message": "PNG"
+  },
+  "menu_jpg": {
+    "message": "JPG"
+  },
+  "menu_webp": {
+    "message": "WebP"
+  },
+  "tagline": {
+    "message": "이미지 우클릭 → PNG·JPG·WebP로 이미지 저장"
+  },
+  "permTitle": {
+    "message": "모든 사이트의 이미지 읽기 허용"
+  },
+  "permBody": {
+    "message": "많은 이미지가 다른 주소(CDN)에 있어요. 우클릭한 이미지를 읽으려면 이 권한이 필요합니다. 변환은 브라우저 안에서만 하고, 어디에도 올리지 않아요."
+  },
+  "permBtn": {
+    "message": "허용하기"
+  },
+  "permOk": {
+    "message": "모든 사이트의 이미지를 저장할 수 있어요."
+  },
+  "pendingSaved": {
+    "message": "저장했어요: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optSaveAs": {
+    "message": "저장할 위치를 매번 묻기"
+  },
+  "proOptions": {
+    "message": "Pro 기능"
+  },
+  "proLocked": {
+    "message": "Pro 전용"
+  },
+  "optQuality": {
+    "message": "JPG·WebP 화질:"
+  },
+  "optResize": {
+    "message": "크기"
+  },
+  "resizeNone": {
+    "message": "원본 크기"
+  },
+  "resizePercent": {
+    "message": "비율(%)"
+  },
+  "resizeMax": {
+    "message": "최대 너비(px)"
+  },
+  "optTemplate": {
+    "message": "파일 이름"
+  },
+  "templateHelp": {
+    "message": "{name} 원래 이름, {site} 사이트, {date} 날짜, {time} 시각, {n} 번호"
+  },
+  "batchTitle": {
+    "message": "이 페이지의 이미지 전부 저장"
+  },
+  "batchMin": {
+    "message": "이보다 작은 이미지는 건너뛰기(px)"
+  },
+  "batchNone": {
+    "message": "이 페이지에서 이미지를 찾지 못했어요."
+  },
+  "batchBlocked": {
+    "message": "이 페이지는 읽을 수 없어요(브라우저 설정 화면과 웹 스토어는 보호됨)."
+  },
+  "batchWorking": {
+    "message": "이미지 $P1$개 저장 중…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "batchDone": {
+    "message": "$P1$개 저장 · 실패 $P2$개 (다운로드/Imgform 폴더)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "proPitch": {
+    "message": "Pro는 화질·크기 조절, 파일 이름 규칙, 페이지 이미지 전부 저장을 더합니다. 한 번 결제 $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "proRequired": {
+    "message": "Pro 기능이에요. 아래에 라이선스 키를 넣어 주세요."
+  },
+  "buyBtn": {
+    "message": "Pro 구매"
+  },
+  "keyLabel": {
+    "message": "라이선스 키"
+  },
+  "activateBtn": {
+    "message": "등록"
+  },
+  "proActive": {
+    "message": "Pro가 켜져 있어요."
+  },
+  "deactivateBtn": {
+    "message": "이 브라우저에서 키 지우기"
+  },
+  "licInvalid": {
+    "message": "키를 찾지 못했어요. 오타를 확인해 주세요."
+  },
+  "licNetwork": {
+    "message": "라이선스 서버에 연결하지 못했어요. 다시 시도해 주세요."
+  },
+  "licLimit": {
+    "message": "이 키를 너무 많은 브라우저에서 쓰고 있어요. 한 곳에서 먼저 지워 주세요."
+  },
+  "licRevoked": {
+    "message": "더 이상 쓸 수 없는 키예요."
+  },
+  "licWrong": {
+    "message": "다른 제품의 키예요."
+  },
+  "licServer": {
+    "message": "문제가 생겼어요. 잠시 후 다시 시도해 주세요."
+  },
+  "errPermission": {
+    "message": "다른 사이트에 있는 이미지예요. 위에서 모든 사이트의 이미지 읽기를 허용한 뒤 다시 해 보세요."
+  },
+  "errFetch": {
+    "message": "마지막 이미지를 읽지 못했어요. 사이트가 다운로드를 막았을 수 있어요."
+  },
+  "errDecode": {
+    "message": "마지막 이미지는 아직 변환할 수 없는 형식이에요(예: SVG)."
+  },
+  "errEncode": {
+    "message": "이 브라우저는 이 형식으로 저장할 수 없어요."
+  },
+  "footerPrivacy": {
+    "message": "아무것도 업로드하지 않아요"
+  },
+  "footerSource": {
+    "message": "소스 코드"
+  }
+}

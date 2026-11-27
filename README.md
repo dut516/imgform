@@ -1,0 +1,28 @@
+# Imgform
+
+Right-click any image and save it as PNG, JPG or WebP. Converted on your device: nothing is uploaded, no account, no tracking.
+
+## Features
+- Free: PNG / JPG / WebP from the right-click menu, no limits. Reads WebP, AVIF, GIF (first frame), PNG, JPG.
+- Pro (one-time, license key via Polar): JPG/WebP quality, resize (% or max width), file-name patterns (`{name} {site} {date} {time} {n}`), save every image on a page.
+
+## Privacy
+Images are fetched from the address the page already uses and converted with `OffscreenCanvas` inside the extension. The only outside call is the license check to Polar, and only after a Pro key is entered. See `site/privacy.html`.
+
+## Develop
+```
+npm install
+npm test               # unit tests
+npm run test:browser   # Edge end-to-end: real conversion, permission flow, Pro gating, popup
+npm run locales        # _locales from tools/locales.mjs (single source for all UI text)
+npm run icons          # icons/ and store/logo-300.png
+node tools/make-store-assets.mjs   # store screenshots and promo tiles
+npm run package        # dist/imgform-<version>.zip
+```
+Load unpacked: `chrome://extensions` → Developer mode → Load unpacked → this folder.
+
+## Pro setup
+Fill `POLAR_BENEFIT_ID` and `BUY_URL` in `src/config.js` after creating the Polar product (license-key benefit, activation limit 3). Until then the buy button is hidden.
+
+## License
+MIT

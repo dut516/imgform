@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Imgform – 画像をPNG・JPG・WebPで保存"
+  },
+  "extShortName": {
+    "message": "Imgform"
+  },
+  "extDescription": {
+    "message": "画像を右クリックしてPNG・JPG・WebPで保存。変換は端末内だけ。追跡なし、登録不要。"
+  },
+  "menuParent": {
+    "message": "PNG・JPG・WebPで画像を保存"
+  },
+  "menu_png": {
+    "message": "PNG"
+  },
+  "menu_jpg": {
+    "message": "JPG"
+  },
+  "menu_webp": {
+    "message": "WebP"
+  },
+  "tagline": {
+    "message": "画像を右クリック → PNG・JPG・WebPで画像を保存"
+  },
+  "permTitle": {
+    "message": "すべてのサイトの画像の読み込みを許可"
+  },
+  "permBody": {
+    "message": "多くの画像は別のドメイン(CDN)にあります。右クリックした画像を読み込むために必要です。変換はブラウザ内だけで行い、どこにも送信しません。"
+  },
+  "permBtn": {
+    "message": "許可する"
+  },
+  "permOk": {
+    "message": "すべてのサイトの画像を保存できます。"
+  },
+  "pendingSaved": {
+    "message": "保存しました: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optSaveAs": {
+    "message": "保存場所を毎回確認する"
+  },
+  "proOptions": {
+    "message": "Pro機能"
+  },
+  "proLocked": {
+    "message": "Pro専用"
+  },
+  "optQuality": {
+    "message": "JPG・WebPの画質:"
+  },
+  "optResize": {
+    "message": "サイズ"
+  },
+  "resizeNone": {
+    "message": "元のサイズ"
+  },
+  "resizePercent": {
+    "message": "倍率(%)"
+  },
+  "resizeMax": {
+    "message": "最大幅(px)"
+  },
+  "optTemplate": {
+    "message": "ファイル名"
+  },
+  "templateHelp": {
+    "message": "{name} 元の名前、{site} サイト、{date} 日付、{time} 時刻、{n} 番号"
+  },
+  "batchTitle": {
+    "message": "このページの画像をすべて保存"
+  },
+  "batchMin": {
+    "message": "これより小さい画像は除外(px)"
+  },
+  "batchNone": {
+    "message": "このページに画像が見つかりません。"
+  },
+  "batchBlocked": {
+    "message": "このページは読み込めません(ブラウザの設定画面やストアは保護されています)。"
+  },
+  "batchWorking": {
+    "message": "画像$P1$枚を保存中…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "batchDone": {
+    "message": "$P1$枚保存 · 失敗$P2$枚 (ダウンロード/Imgform)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "proPitch": {
+    "message": "Proでは画質・サイズ調整、ファイル名ルール、ページ内の画像一括保存が使えます。買い切り$P1$。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "proRequired": {
+    "message": "Pro機能です。下にライセンスキーを入力してください。"
+  },
+  "buyBtn": {
+    "message": "Proを購入"
+  },
+  "keyLabel": {
+    "message": "ライセンスキー"
+  },
+  "activateBtn": {
+    "message": "登録"
+  },
+  "proActive": {
+    "message": "Proが有効です。"
+  },
+  "deactivateBtn": {
+    "message": "このブラウザからキーを削除"
+  },
+  "licInvalid": {
+    "message": "キーが見つかりません。入力ミスを確認してください。"
+  },
+  "licNetwork": {
+    "message": "ライセンスサーバーに接続できません。もう一度お試しください。"
+  },
+  "licLimit": {
+    "message": "このキーは使用中のブラウザが多すぎます。先に1つから削除してください。"
+  },
+  "licRevoked": {
+    "message": "このキーは無効になっています。"
+  },
+  "licWrong": {
+    "message": "別の製品のキーです。"
+  },
+  "licServer": {
+    "message": "問題が発生しました。しばらくしてからお試しください。"
+  },
+  "errPermission": {
+    "message": "別のサイトの画像です。上ですべてのサイトの画像の読み込みを許可してから、もう一度お試しください。"
+  },
+  "errFetch": {
+    "message": "最後の画像を読み込めませんでした。サイトがダウンロードを制限している可能性があります。"
+  },
+  "errDecode": {
+    "message": "最後の画像はまだ変換できない形式です(例: SVG)。"
+  },
+  "errEncode": {
+    "message": "このブラウザはこの形式で保存できません。"
+  },
+  "footerPrivacy": {
+    "message": "何もアップロードしません"
+  },
+  "footerSource": {
+    "message": "ソースコード"
+  }
+}
