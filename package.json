@@ -10,7 +10,9 @@
     "test:browser": "node tests/browser.test.mjs",
     "icons": "node tools/make-icons.mjs",
     "locales": "node tools/locales.mjs",
-    "package": "node tools/package.mjs"
+    "package": "node tools/package.mjs",
+    "test:firefox": "node tests/firefox.test.mjs",
+    "package:firefox": "node tools/package.mjs firefox"
   },
   "devDependencies": {
     "puppeteer-core": "24.10.0"

@@ -71,8 +71,12 @@ async function saveOne({ src, pageUrl, format, tab, frameId, index = 1, folder, 
   const name = fileName({ template: s.template, url: src, pageUrl, format, index });
   const batch = folder != null;
   const dir = batch ? folder : folderPath(s.folder, pageUrl);
+  // Chrome's service worker has no URL.createObjectURL, so it gets a data: URL.
+  // Firefox runs this as a background page and does not download data: URLs, so it gets a blob: URL.
+  const blobUrl = typeof URL.createObjectURL === 'function' ? URL.createObjectURL(out) : null;
+  if (blobUrl) setTimeout(() => URL.revokeObjectURL(blobUrl), 120_000);
   await chrome.downloads.download({
-    url: await blobToDataUrl(out),
+    url: blobUrl || await blobToDataUrl(out),
     filename: dir ? `${dir}/${name}` : name,
     saveAs: batch ? false : s.saveAs,
     conflictAction: 'uniquify',
