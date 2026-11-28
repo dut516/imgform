@@ -7,6 +7,10 @@ Right-click any image and save it as PNG, JPG or WebP. Converted on your device:
 - Photo metadata (EXIF, GPS) is not copied into saved files: the image is re-encoded from pixels (checked in the browser test).
 - Pro (one-time, license key via Polar): JPG/WebP quality, resize (% or max width), file-name patterns (`{name} {site} {date} {time} {n}`), save every image on a page.
 
+## Install
+- Microsoft Edge: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ccmddkkeimhoknjcnpdpcbhifekdlhii)
+- Chrome and Firefox: in store review.
+
 ## Privacy
 Images are fetched from the address the page already uses and converted with `OffscreenCanvas` inside the extension. The only outside call is the license check to Polar, and only after a Pro key is entered. See `site/privacy.html`.
 
@@ -24,6 +28,11 @@ Load unpacked: `chrome://extensions` → Developer mode → Load unpacked → th
 
 ## Pro setup
 Fill `POLAR_BENEFIT_ID` and `BUY_URL` in `src/config.js` after creating the Polar product (license-key benefit, activation limit 3). Until then the buy button is hidden.
+
+## Also from the same author
+- **[Pagefold](https://chromewebstore.google.com/detail/chlioedjaodahgobjhnnbmamlfcfcjmn)** — save web pages to Google Drive as PDF or Google Docs.
+- **[Tabsafe](https://microsoftedge.microsoft.com/addons/detail/haadmfmahhjdmkmfjgiipakncfpmaono)** — save tabs and sessions that never get lost.
+- For VS Code: **[Docquill](https://marketplace.visualstudio.com/items?itemName=sukyo.docquill)** (Python docstrings), **[Doxquill](https://marketplace.visualstudio.com/items?itemName=sukyo.doxquill)** (C/C++ Doxygen comments), **[Tagtrail](https://marketplace.visualstudio.com/items?itemName=sukyo.tagtrail)** (TODO tree).
 
 ## License
 MIT
