@@ -6,7 +6,7 @@
     "message": "Imgform"
   },
   "extDescription": {
-    "message": "Right-click any image and save it as PNG, JPG or WebP. Converted on your device. No tracking, no account."
+    "message": "Right-click any image to save it as PNG, JPG or WebP. Free, unlimited, no account. Converted on your device, never uploaded."
   },
   "menuParent": {
     "message": "Save image as PNG / JPG / WebP"
@@ -45,6 +45,15 @@
   },
   "optSaveAs": {
     "message": "Ask where to save each file"
+  },
+  "optFolder": {
+    "message": "Save into a folder inside Downloads"
+  },
+  "folderPlaceholder": {
+    "message": "e.g. Images/{site}"
+  },
+  "folderHelp": {
+    "message": "Leave empty for Downloads itself. {site} = website, {date} = today. Photo metadata (EXIF, GPS location) is never copied into saved files."
   },
   "proOptions": {
     "message": "Pro options"
@@ -94,7 +103,7 @@
     }
   },
   "batchDone": {
-    "message": "Saved $P1$ · failed $P2$ (in Downloads/Imgform)",
+    "message": "Saved $P1$ · failed $P2$ (in a folder named after the site, inside Downloads)",
     "placeholders": {
       "p1": {
         "content": "$1"

@@ -6,7 +6,7 @@
     "message": "Imgform"
   },
   "extDescription": {
-    "message": "이미지를 우클릭해 PNG·JPG·WebP로 저장하세요. 변환은 내 기기 안에서만. 추적·회원가입 없음."
+    "message": "이미지를 우클릭해 PNG·JPG·WebP로 저장하세요. 무료·무제한·가입 없음. 변환은 내 기기 안에서만, 업로드 없음."
   },
   "menuParent": {
     "message": "PNG·JPG·WebP로 이미지 저장"
@@ -45,6 +45,15 @@
   },
   "optSaveAs": {
     "message": "저장할 위치를 매번 묻기"
+  },
+  "optFolder": {
+    "message": "다운로드 안의 폴더에 저장"
+  },
+  "folderPlaceholder": {
+    "message": "예: 이미지/{site}"
+  },
+  "folderHelp": {
+    "message": "비워 두면 다운로드 폴더에 바로 저장. {site} 사이트 이름, {date} 오늘 날짜. 사진 정보(EXIF·GPS 위치)는 저장 파일에 남지 않아요."
   },
   "proOptions": {
     "message": "Pro 기능"
@@ -94,7 +103,7 @@
     }
   },
   "batchDone": {
-    "message": "$P1$개 저장 · 실패 $P2$개 (다운로드/Imgform 폴더)",
+    "message": "$P1$개 저장 · 실패 $P2$개 (다운로드 안 사이트 이름 폴더)",
     "placeholders": {
       "p1": {
         "content": "$1"

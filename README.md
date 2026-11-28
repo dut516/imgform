@@ -3,7 +3,8 @@
 Right-click any image and save it as PNG, JPG or WebP. Converted on your device: nothing is uploaded, no account, no tracking.
 
 ## Features
-- Free: PNG / JPG / WebP from the right-click menu, no limits. Reads WebP, AVIF, GIF (first frame), PNG, JPG.
+- Free, unlimited, no account: PNG / JPG / WebP from the right-click menu. Reads WebP, AVIF, GIF (first frame), PNG, JPG. Save into a subfolder of Downloads (`Images/{site}`, `{date}`).
+- Photo metadata (EXIF, GPS) is not copied into saved files: the image is re-encoded from pixels (checked in the browser test).
 - Pro (one-time, license key via Polar): JPG/WebP quality, resize (% or max width), file-name patterns (`{name} {site} {date} {time} {n}`), save every image on a page.
 
 ## Privacy

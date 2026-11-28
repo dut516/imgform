@@ -15,8 +15,10 @@ const edge = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const png = readFileSync(join(root, 'store/logo-300.png'));
+let exifJpg = null; // a JPEG with an EXIF block (camera + GPS-like text), built in step 1b
 // Image host on its own origin, sending no CORS headers (like most CDNs).
 const imgServer = createServer((req, res) => {
+  if (req.url.startsWith('/exif') && exifJpg) { res.writeHead(200, { 'Content-Type': 'image/jpeg' }); return res.end(exifJpg); }
   if (req.url.startsWith('/photo')) { res.writeHead(200, { 'Content-Type': 'image/png' }); return res.end(png); }
   res.writeHead(404); res.end();
 }).listen(0);
@@ -92,6 +94,36 @@ try {
   assert.deepEqual(files.sort(), ['photo-one.jpg', 'photo-one.png', 'photo-one.webp']);
   for (const f of files) assert.equal(magic(join(dl1, f)), f.split('.').pop(), `${f} has real ${f.split('.').pop()} bytes`);
   console.log('1. cross-origin PNG saved as real JPG, WebP, PNG:', files.join(', '));
+
+  // 1b) EXIF/GPS metadata is not carried into the saved file (canvas re-encode).
+  {
+    const base = readFileSync(join(dl1, 'photo-one.jpg'));
+    const marker = Buffer.from('IMGFORM-GPS-37.5665N-126.9780E');
+    const tiff = Buffer.concat([Buffer.from([0x45,0x78,0x69,0x66,0,0,0x49,0x49,0x2a,0,8,0,0,0]), marker]);
+    const len = Buffer.alloc(2); len.writeUInt16BE(tiff.length + 2);
+    exifJpg = Buffer.concat([base.subarray(0, 2), Buffer.from([0xff, 0xe1]), len, tiff, base.subarray(2)]);
+    assert.ok(exifJpg.includes(marker) && exifJpg.includes(Buffer.from('Exif')), 'test input carries EXIF');
+    const dlx = join(outDir, 'dlx'); rmSync(dlx, { recursive: true, force: true });
+    await sw.evaluate(() => chrome.storage.sync.set({ settings: { folder: 'exif-check' } }));
+    for (const format of ['jpg', 'png', 'webp']) {
+      await sw.evaluate((src, pageUrl, format) => self.__imgformSave({ src, pageUrl, format }), `${imgBase}/exif-photo.jpg`, pageUrl, format);
+    }
+    const out = (await waitFiles(join(dl1, 'exif-check'), 3)).sort();
+    assert.deepEqual(out, ['exif-photo.jpg', 'exif-photo.png', 'exif-photo.webp']);
+    for (const f of out) {
+      const b = readFileSync(join(dl1, 'exif-check', f));
+      assert.ok(!b.includes(marker), `${f}: GPS text removed`);
+      assert.ok(!b.includes(Buffer.from([0x45,0x78,0x69,0x66,0])), `${f}: no EXIF block`);
+    }
+    console.log('1b. EXIF/GPS removed in JPG, PNG, WebP; free subfolder "exif-check/" used');
+  }
+
+  // 1c) Free subfolder setting with {site}; unsafe parts are dropped.
+  await sw.evaluate(() => chrome.storage.sync.set({ settings: { folder: '../Pics/{site}' } }));
+  await sw.evaluate((src, pageUrl) => self.__imgformSave({ src, pageUrl, format: 'png' }), `${imgBase}/photo-one.png`, pageUrl);
+  files = await waitFor(dl1, 'Pics/localhost/photo-one.png');
+  assert.ok(files.includes('Pics/localhost/photo-one.png'), 'subfolder with {site}: ' + files.join(','));
+  console.log('1c. free subfolder "Pics/{site}" → Pics/localhost/photo-one.png');
 
   // 2) Free plan ignores a saved Pro template; Pro applies it, plus save-all into a site folder.
   await sw.evaluate(() => chrome.storage.sync.set({ settings: { template: '{site}_{name}', resizeMode: 'max', resizeValue: 100 } }));

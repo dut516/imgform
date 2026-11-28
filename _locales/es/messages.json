@@ -6,7 +6,7 @@
     "message": "Imgform"
   },
   "extDescription": {
-    "message": "Haz clic derecho en una imagen y guárdala como PNG, JPG o WebP. Se convierte en tu equipo. Sin rastreo ni cuenta."
+    "message": "Guarda cualquier imagen como PNG, JPG o WebP con clic derecho. Gratis, sin límites, sin cuenta. Se convierte en tu equipo."
   },
   "menuParent": {
     "message": "Guardar imagen como PNG / JPG / WebP"
@@ -45,6 +45,15 @@
   },
   "optSaveAs": {
     "message": "Preguntar dónde guardar cada archivo"
+  },
+  "optFolder": {
+    "message": "Guardar en una carpeta dentro de Descargas"
+  },
+  "folderPlaceholder": {
+    "message": "p. ej. Imágenes/{site}"
+  },
+  "folderHelp": {
+    "message": "Vacío = la propia carpeta Descargas. {site} = sitio web, {date} = hoy. Los metadatos de la foto (EXIF, ubicación GPS) nunca se copian."
   },
   "proOptions": {
     "message": "Opciones Pro"
@@ -94,7 +103,7 @@
     }
   },
   "batchDone": {
-    "message": "Guardadas $P1$ · fallidas $P2$ (en Descargas/Imgform)",
+    "message": "Guardadas $P1$ · fallidas $P2$ (en una carpeta con el nombre del sitio, en Descargas)",
     "placeholders": {
       "p1": {
         "content": "$1"

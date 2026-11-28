@@ -1,6 +1,6 @@
 {
   "name": "imgform",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Chrome/Edge extension: right-click any image and save it as PNG, JPG or WebP, converted on your device",
   "type": "module",

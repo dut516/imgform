@@ -6,7 +6,7 @@
     "message": "Imgform"
   },
   "extDescription": {
-    "message": "画像を右クリックしてPNG・JPG・WebPで保存。変換は端末内だけ。追跡なし、登録不要。"
+    "message": "画像を右クリックしてPNG・JPG・WebPで保存。無料・無制限・登録不要。変換は端末内だけ、アップロードなし。"
   },
   "menuParent": {
     "message": "PNG・JPG・WebPで画像を保存"
@@ -45,6 +45,15 @@
   },
   "optSaveAs": {
     "message": "保存場所を毎回確認する"
+  },
+  "optFolder": {
+    "message": "ダウンロード内のフォルダに保存"
+  },
+  "folderPlaceholder": {
+    "message": "例: 画像/{site}"
+  },
+  "folderHelp": {
+    "message": "空欄ならダウンロードフォルダに直接保存。{site} サイト名、{date} 今日の日付。写真情報(EXIF・GPS位置)は保存ファイルに残りません。"
   },
   "proOptions": {
     "message": "Pro機能"
@@ -94,7 +103,7 @@
     }
   },
   "batchDone": {
-    "message": "$P1$枚保存 · 失敗$P2$枚 (ダウンロード/Imgform)",
+    "message": "$P1$枚保存 · 失敗$P2$枚 (ダウンロード内のサイト名フォルダ)",
     "placeholders": {
       "p1": {
         "content": "$1"

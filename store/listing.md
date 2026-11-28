@@ -2,7 +2,7 @@
 
 ## 기본
 - 이름(manifest, 언어별 자동): `Imgform – Save Image as PNG, JPG or WebP`
-- 요약(132자 이내, 언어별 자동): `Right-click any image and save it as PNG, JPG or WebP. Converted on your device. No tracking, no account.`
+- 요약(132자 이내, 언어별 자동): `Right-click any image to save it as PNG, JPG or WebP. Free, unlimited, no account. Converted on your device, never uploaded.`
 - 카테고리: Productivity → Tools (Chrome: "Tools")
 - 언어: English(기본), 한국어, 日本語, Español
 - 홈페이지: https://dut516.github.io/imgform/
@@ -12,6 +12,7 @@
 
 ## 상세 설명 (English)
 Save any image on the web as PNG, JPG or WebP, straight from the right-click menu.
+Free, unlimited, no account.
 
 HOW IT WORKS
 1. Right-click an image.
@@ -20,13 +21,15 @@ HOW IT WORKS
 
 PRIVATE BY DESIGN
 • Images are read and converted inside your browser. Nothing is uploaded.
+• Photo metadata (EXIF: camera details, GPS location) is not copied into the saved file.
 • No account, no analytics, no ads, no tracking.
 • Open source (MIT). Read the code: https://github.com/dut516/imgform
 • Asks for one optional permission ("read images from all sites") only when an image is on another domain, and only if you allow it.
 
 FREE
-• PNG, JPG and WebP from the right-click menu, no limits.
+• PNG, JPG and WebP from the right-click menu. Unlimited, no account, no sign-up.
 • Reads WebP, AVIF, GIF (first frame), PNG and JPG.
+• Save into a folder of your choice inside Downloads, e.g. Images/{site} or Images/{date}.
 • Option to choose the save location every time.
 
 PRO (one-time payment)
@@ -39,6 +42,7 @@ Not affiliated with any other image-saving extension.
 
 ## 상세 설명 (한국어)
 웹의 어떤 이미지든 우클릭 메뉴에서 바로 PNG, JPG, WebP로 저장하세요.
+무료·무제한·가입 없음.
 
 사용법
 1. 이미지를 우클릭합니다.
@@ -47,13 +51,15 @@ Not affiliated with any other image-saving extension.
 
 처음부터 개인정보 보호
 • 이미지는 브라우저 안에서만 읽고 변환합니다. 아무것도 업로드하지 않습니다.
+• 사진 정보(EXIF: 카메라 정보, GPS 위치)는 저장 파일에 옮기지 않습니다.
 • 회원가입, 분석, 광고, 추적이 없습니다.
 • 소스 코드 공개(MIT): https://github.com/dut516/imgform
 • 다른 주소(CDN)에 있는 이미지일 때만, 허용할 경우에 한해 "모든 사이트의 이미지 읽기" 권한을 한 번 요청합니다.
 
 무료
-• 우클릭으로 PNG·JPG·WebP 저장, 횟수 제한 없음
+• 우클릭으로 PNG·JPG·WebP 저장. 무제한, 회원가입 없음
 • WebP, AVIF, GIF(첫 프레임), PNG, JPG 읽기
+• 다운로드 안의 원하는 폴더에 저장(예: 이미지/{site}, 이미지/{date})
 • 저장 위치를 매번 고르는 옵션
 
 Pro (한 번 결제)
@@ -78,4 +84,5 @@ Pro (한 번 결제)
 - 세 가지 인증 모두 체크: 판매 안 함 / 무관한 목적 사용 안 함 / 신용 평가 사용 안 함
 
 ## Edge 추가 메모
+- 0.1.1 변경: 요약·설명에 "Free, unlimited, no account", 하위 폴더 옵션, EXIF 미복사 안내(Edge 실제 테스트로 확인).
 - 같은 zip, 같은 설명. "Search terms"(최대 7개): save image as png, webp to jpg, image converter, save as jpg, convert webp, image downloader, png converter

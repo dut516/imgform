@@ -22,6 +22,8 @@ async function load() {
   $('permBox').classList.toggle('hidden', state.allSites);
   $('permOk').classList.toggle('hidden', !state.allSites);
   $('saveAs').checked = !!s.saveAs;
+  $('folder').value = s.folder || '';
+  $('folder').placeholder = t('folderPlaceholder');
   $('quality').value = s.quality;
   $('qOut').textContent = s.quality;
   $('resizeMode').value = s.resizeMode;
@@ -58,6 +60,7 @@ function proGuard(e) {
 }
 
 $('saveAs').onchange = () => saveSetting({ saveAs: $('saveAs').checked });
+$('folder').onchange = () => saveSetting({ folder: $('folder').value.trim() });
 $('quality').oninput = () => { $('qOut').textContent = $('quality').value; };
 $('quality').onchange = (e) => { if (proGuard(e)) return load(); saveSetting({ quality: Number($('quality').value) }); };
 $('resizeMode').onchange = (e) => {

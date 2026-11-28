@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { baseName, siteName, fileName, targetSize, effectiveSettings, sanitize, DEFAULTS } from '../src/convert.js';
+import { baseName, siteName, fileName, targetSize, effectiveSettings, sanitize, folderPath, DEFAULTS } from '../src/convert.js';
 
 test('baseName strips extension, query and decodes', () => {
   assert.equal(baseName('https://cdn.x.com/a/b/My%20Photo.webp?w=800'), 'My Photo');
@@ -39,4 +39,14 @@ test('free plan ignores Pro-only settings', () => {
   const pro = effectiveSettings(saved, true);
   assert.equal(pro.quality, 40);
   assert.equal(pro.template, '{site}');
+});
+
+test('folderPath cleans each part and fills tokens', () => {
+  const now = new Date(2026, 10, 28);
+  assert.equal(folderPath('', 'https://a.com'), '');
+  assert.equal(folderPath('Images/{site}', 'https://www.blog.com/p'), 'Images/blog.com');
+  assert.equal(folderPath('../x\\{date}/', 'https://a.com', now), 'x/2026-11-28');
+  assert.equal(folderPath('C:/Users/a', 'https://a.com'), 'C_/Users/a');
+  assert.equal(folderPath('a/b/c/d/e/f/g', 'https://a.com'), 'a/b/c/d/e');
+  assert.equal(folderPath('  /  / ', 'https://a.com'), '');
 });

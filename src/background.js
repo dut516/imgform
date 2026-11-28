@@ -1,7 +1,7 @@
 // Imgform service worker: right-click menu, fetch -> convert -> download, save-all, Pro license.
 // Images are read and converted inside the browser. The only outside call is the Polar
 // license check, and only after the user enters a Pro key.
-import { FORMATS, effectiveSettings, fileName, convertBlob, blobToDataUrl, ConvertError, siteName } from './convert.js';
+import { FORMATS, effectiveSettings, fileName, convertBlob, blobToDataUrl, ConvertError, siteName, folderPath } from './convert.js';
 import * as license from './license.js';
 import { BUY_URL, LICENSE_RECHECK_DAYS, BATCH_LIMIT, PRICE_LABEL, SOURCE_URL } from './config.js';
 
@@ -65,14 +65,16 @@ async function readImage(src, tab, frameId) {
 }
 
 // ---------- save one ----------
-async function saveOne({ src, pageUrl, format, tab, frameId, index = 1, folder = '', s }) {
+async function saveOne({ src, pageUrl, format, tab, frameId, index = 1, folder, s }) {
   const blob = await readImage(src, tab, frameId);
   const out = await convertBlob(blob, { format, ...s });
   const name = fileName({ template: s.template, url: src, pageUrl, format, index });
+  const batch = folder != null;
+  const dir = batch ? folder : folderPath(s.folder, pageUrl);
   await chrome.downloads.download({
     url: await blobToDataUrl(out),
-    filename: folder ? `${folder}/${name}` : name,
-    saveAs: folder ? false : s.saveAs,
+    filename: dir ? `${dir}/${name}` : name,
+    saveAs: batch ? false : s.saveAs,
     conflictAction: 'uniquify',
   });
   return name;
@@ -105,7 +107,7 @@ chrome.contextMenus.onClicked.addListener(async (info, tab) => {
 // ---------- save all (Pro) ----------
 async function saveAll({ srcs, pageUrl, format }) {
   const s = await settings();
-  const folder = `Imgform/${siteName(pageUrl)}`;
+  const folder = [folderPath(s.folder, pageUrl) || 'Imgform', siteName(pageUrl)].join('/');
   let ok = 0, failed = 0;
   const list = [...new Set(srcs)].slice(0, BATCH_LIMIT);
   for (let i = 0; i < list.length; i++) {

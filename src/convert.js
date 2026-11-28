@@ -15,6 +15,7 @@ export const DEFAULTS = {
   template: '{name}', // Pro
   batchMin: 100, // px, Pro
   jpgBackground: '#ffffff',
+  folder: '', // subfolder inside Downloads, free; tokens {site} {date}
 };
 
 // Settings as they apply to the current plan: free users get the defaults for Pro-only options.
@@ -78,6 +79,20 @@ export function fileName({ template = '{name}', url, pageUrl, format, now = new 
   out = sanitize(out);
   if (!/[^_\s.-]/.test(out)) out = 'image';
   return `${out}.${ext}`;
+}
+
+// Subfolder inside Downloads from the user's setting ("Images/{site}" -> "Images/blog.com").
+// Each part is cleaned; "..", empty parts and absolute paths are dropped. At most 5 levels.
+export function folderPath(template, pageUrl, now = new Date()) {
+  const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  return String(template || '')
+    .replace(/\{site\}/g, siteName(pageUrl))
+    .replace(/\{date\}/g, date)
+    .split(/[\\/]+/)
+    .map((p) => sanitize(p))
+    .filter((p) => p && p !== '..' && /[^_\s.-]/.test(p))
+    .slice(0, 5)
+    .join('/');
 }
 
 // Target size for the resize option. Never upscales with "max".
